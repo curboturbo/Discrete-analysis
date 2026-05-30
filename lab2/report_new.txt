@@ -1,0 +1,621 @@
+--------------------------------------------------------------------------------
+Profile data file './callgrind.out.39805' (creator: callgrind-3.19.0)
+--------------------------------------------------------------------------------
+I1 cache: 
+D1 cache: 
+LL cache: 
+Timerange: Basic block 0 - 8775592
+Trigger: Program termination
+Profiled target:  ./main (PID 39805, part 1)
+Events recorded:  Ir
+Events shown:     Ir
+Event sort order: Ir
+Thresholds:       99
+Include dirs:     
+User annotated:   
+Auto-annotation:  on
+
+--------------------------------------------------------------------------------
+Ir                  
+--------------------------------------------------------------------------------
+38,293,014 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+Ir                  file:function
+--------------------------------------------------------------------------------
+4,610,921 (12.04%)  avl.cpp:AVL::Add(TreeNode*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long long, bool&)'2 [/workspaces/DA/lab2/main]
+3,186,657 ( 8.32%)  ./string/../sysdeps/x86_64/multiarch/memcmp-avx2-movbe.S:__memcmp_avx2_movbe [/usr/lib/x86_64-linux-gnu/libc.so.6]
+2,858,118 ( 7.46%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const [/usr/local/lib64/libstdc++.so.6.0.33]
+2,775,532 ( 7.25%)  avl.cpp:AVL::SetHeight(TreeNode*) [/workspaces/DA/lab2/main]
+2,168,843 ( 5.66%)  ???:std::istreambuf_iterator<char, std::char_traits<char> > std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract_int<unsigned long long>(std::istreambuf_iterator<char, std::char_traits<char> >, std::istreambuf_iterator<char, std::char_traits<char> >, std::ios_base&, std::_Ios_Iostate&, unsigned long long&) const [/usr/local/lib64/libstdc++.so.6.0.33]
+1,983,492 ( 5.18%)  avl.cpp:AVL::TakeBalance(TreeNode*) [/workspaces/DA/lab2/main]
+1,828,369 ( 4.77%)  /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator==<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [/workspaces/DA/lab2/main]
+1,636,357 ( 4.27%)  ???:std::basic_istream<char, std::char_traits<char> >& std::operator>><char, std::char_traits<char>, std::allocator<char> >(std::basic_istream<char, std::char_traits<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&) [/usr/local/lib64/libstdc++.so.6.0.33]
+1,541,338 ( 4.03%)  avl.cpp:AVL::GetHeight(TreeNode*) [/workspaces/DA/lab2/main]
+1,469,716 ( 3.84%)  avl.cpp:Preprocessor::toLower(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&) [/workspaces/DA/lab2/main]
+1,111,606 ( 2.90%)  ???:std::istream::sentry::sentry(std::istream&, bool) [/usr/local/lib64/libstdc++.so.6.0.33]
+1,020,709 ( 2.67%)  /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator><char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [/workspaces/DA/lab2/main]
+1,015,472 ( 2.65%)  /usr/local/include/c++/14.3.0/bits/stl_algobase.h:int const& std::max<int>(int const&, int const&) [/workspaces/DA/lab2/main]
+  952,658 ( 2.49%)  /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator< <char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [/workspaces/DA/lab2/main]
+  765,692 ( 2.00%)  ./malloc/./malloc/malloc.c:_int_malloc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  509,280 ( 1.33%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size() const [/usr/local/lib64/libstdc++.so.6.0.33]
+  507,726 ( 1.33%)  ./malloc/./malloc/malloc.c:_int_free [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  492,448 ( 1.29%)  ./elf/../sysdeps/generic/dl-new-hash.h:_dl_lookup_symbol_x
+  486,195 ( 1.27%)  ./elf/./elf/dl-lookup.c:do_lookup_x [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+  457,963 ( 1.20%)  ./ctype/./ctype/ctype.c:tolower [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  448,208 ( 1.17%)  /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator==<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [/workspaces/DA/lab2/main]
+  434,284 ( 1.13%)  /usr/local/include/c++/14.3.0/bits/char_traits.h:std::char_traits<char>::compare(char const*, char const*, unsigned long) [/workspaces/DA/lab2/main]
+  412,361 ( 1.08%)  avl.cpp:AVL::Add(TreeNode*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long long, bool&) [/workspaces/DA/lab2/main]
+  382,500 ( 1.00%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long) [/usr/local/lib64/libstdc++.so.6.0.33]
+  382,400 ( 1.00%)  ???:void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char*>(char*, char*, std::forward_iterator_tag) [/usr/local/lib64/libstdc++.so.6.0.33]
+  364,621 ( 0.95%)  main.cpp:main [/workspaces/DA/lab2/main]
+  333,064 ( 0.87%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[](unsigned long) [/usr/local/lib64/libstdc++.so.6.0.33]
+  286,848 ( 0.75%)  ???:std::istream& std::istream::_M_extract<unsigned long long>(unsigned long long&) [/usr/local/lib64/libstdc++.so.6.0.33]
+  274,832 ( 0.72%)  avl.cpp:AVL::Vacuum(TreeNode*)'2 [/workspaces/DA/lab2/main]
+  245,245 ( 0.64%)  ./malloc/./malloc/malloc.c:malloc [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  235,837 ( 0.62%)  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:__memcpy_avx_unaligned_erms [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  197,208 ( 0.51%)  ???:0x000000000013aba0 [/usr/local/lib64/libstdc++.so.6.0.33]
+  173,040 ( 0.45%)  ./elf/./elf/dl-lookup.c:_dl_lookup_symbol_x [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+  156,273 ( 0.41%)  ./string/../sysdeps/x86_64/multiarch/strlen-avx2.S:__strlen_avx2 [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  155,380 ( 0.41%)  /usr/local/include/c++/14.3.0/bits/char_traits.h:std::char_traits<char>::length(char const*) [/workspaces/DA/lab2/main]
+  143,400 ( 0.37%)  avl.h:TreeNode::TreeNode(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned long long) [/workspaces/DA/lab2/main]
+  142,827 ( 0.37%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::length() const [/usr/local/lib64/libstdc++.so.6.0.33]
+  131,472 ( 0.34%)  ???:0x0000000000135ed0 [/usr/local/lib64/libstdc++.so.6.0.33]
+  126,481 ( 0.33%)  ./elf/./elf/dl-reloc.c:_dl_relocate_object [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+  125,475 ( 0.33%)  ./malloc/./malloc/malloc.c:free [/usr/lib/x86_64-linux-gnu/libc.so.6]
+  123,226 ( 0.32%)  ./elf/../sysdeps/x86_64/dl-machine.h:_dl_relocate_object
+  108,552 ( 0.28%)  ???:std::locale::id::_M_id() const [/usr/local/lib64/libstdc++.so.6.0.33]
+  107,562 ( 0.28%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string() [/usr/local/lib64/libstdc++.so.6.0.33]
+  107,554 ( 0.28%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [/usr/local/lib64/libstdc++.so.6.0.33]
+  106,782 ( 0.28%)  ./elf/./elf/do-rel.h:_dl_relocate_object
+  101,424 ( 0.26%)  ./elf/./elf/dl-lookup.c:check_match [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+   95,728 ( 0.25%)  ???:std::locale::~locale() [/usr/local/lib64/libstdc++.so.6.0.33]
+   94,428 ( 0.25%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data() const [/usr/local/lib64/libstdc++.so.6.0.33]
+   89,640 ( 0.23%)  ???:0x000000000010efc0 [/usr/local/lib64/libstdc++.so.6.0.33]
+   83,664 ( 0.22%)  ???:std::locale::locale(std::locale const&) [/usr/local/lib64/libstdc++.so.6.0.33]
+   77,753 ( 0.20%)  ???:operator new(unsigned long) [/usr/local/lib64/libstdc++.so.6.0.33]
+   65,725 ( 0.17%)  avl.h:TreeNode::~TreeNode() [/workspaces/DA/lab2/main]
+   63,512 ( 0.17%)  ./string/../sysdeps/x86_64/multiarch/../multiarch/strcmp-sse2.S:strcmp [/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2]
+   63,120 ( 0.16%)  avl.cpp:AVL::LeftRotate(TreeNode*) [/workspaces/DA/lab2/main]
+   63,030 ( 0.16%)  avl.cpp:AVL::RightRotate(TreeNode*) [/workspaces/DA/lab2/main]
+   35,862 ( 0.09%)  ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string() [/usr/local/lib64/libstdc++.so.6.0.33]
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: main.cpp
+--------------------------------------------------------------------------------
+Ir              
+
+-- line 7 ----------------------------------------
+     .           #include <string>
+     .           #include <vector>
+     .           #include <fstream>
+     .           #include <cstdint>
+     .           #ifdef DMALLOC
+     .           #include "dmalloc.h"
+     .           #endif
+     .           
+     5 ( 0.00%)  int main(){
+     7 ( 0.00%)      std::ios_base::sync_with_stdio(false);
+15,383 ( 0.04%)  => ???:std::ios_base::sync_with_stdio(bool) (1x)
+   883 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+     8 ( 0.00%)      std::cin.tie(nullptr);
+   977 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+     4 ( 0.00%)  => ???:std::basic_ios<char, std::char_traits<char> >::tie(std::ostream*) (1x)
+     .           
+     8 ( 0.00%)      std::string command;
+     6 ( 0.00%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string() (1x)
+ 1,014 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+     .           
+     1 ( 0.00%)      TreeNode* root = nullptr;
+     3 ( 0.00%)      AVL avl_tree;
+     8 ( 0.00%)  => /workspaces/DA/lab2/avl.h:AVL::AVL() (1x)
+     3 ( 0.00%)      Preprocessor worker;
+     6 ( 0.00%)  => /workspaces/DA/lab2/avl.h:Preprocessor::Preprocessor() (1x)
+     .           
+83,687 ( 0.22%)      while (std::cin >> command) {
+1,404,257 ( 3.67%)  => ???:std::basic_istream<char, std::char_traits<char> >& std::operator>><char, std::char_traits<char>, std::allocator<char> >(std::basic_istream<char, std::char_traits<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&) (5,977x)
+23,908 ( 0.06%)  => ???:std::basic_ios<char, std::char_traits<char> >::operator bool() const (5,977x)
+ 2,192 ( 0.01%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (2x)
+35,856 ( 0.09%)          if (command == "!") {
+619,255 ( 1.62%)  => /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator==<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) (5,976x)
+     .                       std::string action, path;
+     .                       if (!(std::cin >> action >> path)) break;
+     .           
+     .                       if (action == "Save") {
+     .                           std::ofstream out(path, std::ios::binary);
+     .                           if (!out.is_open()) {
+     .                               std::cout << "ERROR: Could not open file for saving\n";
+     .                           } else {
+-- line 34 ----------------------------------------
+-- line 64 ----------------------------------------
+     .           
+     .                               avl_tree.Vacuum(new_root);
+     .                               std::cout << "ERROR: Bad file format\n";
+     .                           }
+     .           
+     .                           in.close();
+     .                       }
+     .                   } 
+35,856 ( 0.09%)          else if (command == "+") {
+621,504 ( 1.62%)  => /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator==<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) (5,976x)
+23,904 ( 0.06%)              std::string word;
+35,856 ( 0.09%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string() (5,976x)
+     .                       unsigned long long number;
+ 5,976 ( 0.02%)              bool flag = false;
+     .           
+65,740 ( 0.17%)              std::cin >> word >> number;
+3,342,738 ( 8.73%)  => ???:std::istream::operator>>(unsigned long long&) (5,976x)
+1,692,632 ( 4.42%)  => ???:std::basic_istream<char, std::char_traits<char> >& std::operator>><char, std::char_traits<char>, std::allocator<char> >(std::basic_istream<char, std::char_traits<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&) (5,976x)
+   742 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+29,880 ( 0.08%)              worker.toLower(word);
+2,406,473 ( 6.28%)  => /workspaces/DA/lab2/avl.cpp:Preprocessor::toLower(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&) (5,976x)
+     .           
+53,784 ( 0.14%)              root = avl_tree.Add(root, word, number, flag);
+24,860,342 (64.92%)  => /workspaces/DA/lab2/avl.cpp:AVL::Add(TreeNode*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long long, bool&) (5,976x)
+     .           
+     .                       //if (flag) std::cout << "OK\n";
+     .                       //else std::cout << "Exist\n";
+29,880 ( 0.08%)          } 
+35,856 ( 0.09%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string() (5,976x)
+     .                   else if (command == "-") {
+     .                       std::string word;
+     .                       std::cin >> word;
+     .           
+     .                       worker.toLower(word);
+     .           
+     .                       bool flag = false;
+     .                       root = avl_tree.Delete(root, word, flag);
+-- line 92 ----------------------------------------
+-- line 101 ----------------------------------------
+     .           
+     .                       if (res == nullptr) {
+     .                           std::cout << "NoSuchWord\n";
+     .                       } else {
+     .                           std::cout << "OK: " << res->int_value << "\n";
+     .                       }
+     .                   }
+     .               }
+     5 ( 0.00%)      avl_tree.Vacuum(root);
+1,065,526 ( 2.78%)  => /workspaces/DA/lab2/avl.cpp:AVL::Vacuum(TreeNode*) (1x)
+     1 ( 0.00%)      return 0;
+    17 ( 0.00%)  }     6 ( 0.00%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string() (1x)
+    27 ( 0.00%)  => /workspaces/DA/lab2/avl.h:AVL::~AVL() (1x)
+     6 ( 0.00%)  => /workspaces/DA/lab2/avl.h:Preprocessor::~Preprocessor() (1x)
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/local/include/c++/14.3.0/bits/basic_string.h
+--------------------------------------------------------------------------------
+Ir               
+
+-- line 3747 ----------------------------------------
+      .              *  @brief  Test equivalence of two strings.
+      .              *  @param __lhs  First string.
+      .              *  @param __rhs  Second string.
+      .              *  @return  True if @a __lhs.compare(@a __rhs) == 0.  False otherwise.
+      .              */
+      .             template<typename _CharT, typename _Traits, typename _Alloc>
+      .               _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+      .               inline bool
+476,329 ( 1.24%)      operator==(const basic_string<_CharT, _Traits, _Alloc>& __lhs,
+      .           	       const basic_string<_CharT, _Traits, _Alloc>& __rhs)
+      .               _GLIBCXX_NOEXCEPT
+      .               {
+612,423 ( 1.60%)        return __lhs.size() == __rhs.size()
+408,282 ( 1.07%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size() const (136,094x)
+399,382 ( 1.04%)  	       && !_Traits::compare(__lhs.data(), __rhs.data(), __lhs.size());
+ 29,286 ( 0.08%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size() const (9,762x)
+410,272 ( 1.07%)  => /usr/local/include/c++/14.3.0/bits/char_traits.h:std::char_traits<char>::compare(char const*, char const*, unsigned long) (9,762x)
+ 58,572 ( 0.15%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data() const (19,524x)
+340,235 ( 0.89%)      }
+      .           
+      .             /**
+      .              *  @brief  Test equivalence of string and C string.
+      .              *  @param __lhs  String.
+      .              *  @param __rhs  C string.
+      .              *  @return  True if @a __lhs.compare(@a __rhs) == 0.  False otherwise.
+      .              */
+      .             template<typename _CharT, typename _Traits, typename _Alloc>
+      .               _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
+      .               inline bool
+ 71,712 ( 0.19%)      operator==(const basic_string<_CharT, _Traits, _Alloc>& __lhs,
+      .           	       const _CharT* __rhs)
+      .               {
+ 95,620 ( 0.25%)        return __lhs.size() == _Traits::length(__rhs)
+323,506 ( 0.84%)  => /usr/local/include/c++/14.3.0/bits/char_traits.h:std::char_traits<char>::length(char const*) (11,952x)
+ 35,856 ( 0.09%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size() const (11,952x)
+  1,088 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+245,020 ( 0.64%)  	       && !_Traits::compare(__lhs.data(), __rhs, __lhs.size());
+359,344 ( 0.94%)  => /usr/local/include/c++/14.3.0/bits/char_traits.h:std::char_traits<char>::compare(char const*, char const*, unsigned long) (11,952x)
+ 35,856 ( 0.09%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::size() const (11,952x)
+ 35,856 ( 0.09%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::data() const (11,952x)
+  1,045 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+ 35,856 ( 0.09%)      }
+      .           
+      .           #if __cpp_lib_three_way_comparison
+      .             /**
+      .              *  @brief  Three-way comparison of a string and a C string.
+      .              *  @param __lhs  A string.
+      .              *  @param __rhs  A null-terminated string.
+      .              *  @return  A value indicating whether `__lhs` is less than, equal to,
+      .              *	       greater than, or incomparable with `__rhs`.
+-- line 3785 ----------------------------------------
+-- line 3866 ----------------------------------------
+      .              *  @brief  Test if string precedes string.
+      .              *  @param __lhs  First string.
+      .              *  @param __rhs  Second string.
+      .              *  @return  True if @a __lhs precedes @a __rhs.  False otherwise.
+      .              */
+      .             template<typename _CharT, typename _Traits, typename _Alloc>
+      .               _GLIBCXX_NODISCARD
+      .               inline bool
+340,235 ( 0.89%)      operator<(const basic_string<_CharT, _Traits, _Alloc>& __lhs,
+      .           	      const basic_string<_CharT, _Traits, _Alloc>& __rhs)
+      .               _GLIBCXX_NOEXCEPT
+612,423 ( 1.60%)      { return __lhs.compare(__rhs) < 0; }
+2,865,467 ( 7.48%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const (68,047x)
+      .           
+      .             /**
+      .              *  @brief  Test if string precedes C string.
+      .              *  @param __lhs  String.
+      .              *  @param __rhs  C string.
+      .              *  @return  True if @a __lhs precedes @a __rhs.  False otherwise.
+      .              */
+      .             template<typename _CharT, typename _Traits, typename _Alloc>
+-- line 3885 ----------------------------------------
+-- line 3907 ----------------------------------------
+      .              *  @brief  Test if string follows string.
+      .              *  @param __lhs  First string.
+      .              *  @param __rhs  Second string.
+      .              *  @return  True if @a __lhs follows @a __rhs.  False otherwise.
+      .              */
+      .             template<typename _CharT, typename _Traits, typename _Alloc>
+      .               _GLIBCXX_NODISCARD
+      .               inline bool
+340,235 ( 0.89%)      operator>(const basic_string<_CharT, _Traits, _Alloc>& __lhs,
+      .           	      const basic_string<_CharT, _Traits, _Alloc>& __rhs)
+      .               _GLIBCXX_NOEXCEPT
+680,474 ( 1.78%)      { return __lhs.compare(__rhs) > 0; }
+2,866,292 ( 7.49%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const (68,047x)
+  1,085 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+      .           
+      .             /**
+      .              *  @brief  Test if string follows C string.
+      .              *  @param __lhs  String.
+      .              *  @param __rhs  C string.
+      .              *  @return  True if @a __lhs follows @a __rhs.  False otherwise.
+      .              */
+      .             template<typename _CharT, typename _Traits, typename _Alloc>
+-- line 3926 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: avl.cpp
+--------------------------------------------------------------------------------
+Ir                 
+
+-- line 73 ----------------------------------------
+        .           
+        .           TreeNode* AVL::Find(TreeNode* node, const std::string& key){
+        .               if (node == nullptr){return node;}
+        .               if (key == node->val){return node;}
+        .               else if (key > node->val){return Find(node->right,key);}
+        .               return Find(node->left, key);
+        .           }
+        .           
+  814,242 ( 2.13%)  TreeNode* AVL::Add(TreeNode* node, const std::string& key, unsigned long long int_value, bool& flag){
+  148,044 ( 0.39%)      if (node == nullptr) {
+   11,950 ( 0.03%)          flag = true;
+  137,437 ( 0.36%)          return new TreeNode(key, int_value);
+    2,762 ( 0.01%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (3x)
+    1,229 ( 0.00%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (1x)
+      188 ( 0.00%)  => ???:operator new(unsigned long) (1x)
+       79 ( 0.00%)  => /workspaces/DA/lab2/avl.h:TreeNode::TreeNode(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned long long) (1x)
+        6 ( 0.00%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string() (1x)
+        .               }
+  476,329 ( 1.24%)      if (key > node->val){
+  342,489 ( 0.89%)  => /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator><char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (5,975x)
+  373,384 ( 0.98%)          node->right = Add(node->right,key, int_value,flag);
+11,239,847 (29.35%)  => avl.cpp:AVL::Add(TreeNode*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long long, bool&)'2 (2,987x)
+        .               }
+  476,329 ( 1.24%)      if (key < node->val){
+  334,600 ( 0.87%)  => /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator< <char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (5,975x)
+  375,122 ( 0.98%)          node->left = Add(node->left, key, int_value,flag);
+11,682,777 (30.51%)  => avl.cpp:AVL::Add(TreeNode*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long long, bool&)'2 (2,988x)
+        .               }
+  476,329 ( 1.24%)      if (key == node->val){
+  243,505 ( 0.64%)  => /usr/local/include/c++/14.3.0/bits/basic_string.h:bool std::operator==<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (5,975x)
+        2 ( 0.00%)          return node;
+        .               }
+  340,230 ( 0.89%)      SetHeight(node);
+  301,403 ( 0.79%)  => avl.cpp:AVL::SetHeight(TreeNode*) (5,975x)
+  408,276 ( 1.07%)      int newBalance = TakeBalance(node);
+  298,746 ( 0.78%)  => avl.cpp:AVL::TakeBalance(TreeNode*) (5,975x)
+  136,092 ( 0.36%)      if (newBalance == -2){
+   18,754 ( 0.05%)          if (TakeBalance(node->right)<=0){return LeftRotate(node);}
+       98 ( 0.00%)  => avl.cpp:AVL::TakeBalance(TreeNode*) (2x)
+      252 ( 0.00%)  => avl.cpp:AVL::LeftRotate(TreeNode*) (2x)
+        .                   else{
+    5,592 ( 0.01%)              node->right = RightRotate(node->right);
+   85,986 ( 0.22%)  => avl.cpp:AVL::RightRotate(TreeNode*) (699x)
+    4,893 ( 0.01%)              return LeftRotate(node);
+   87,162 ( 0.23%)  => avl.cpp:AVL::LeftRotate(TreeNode*) (699x)
+        .                   }
+        .                   
+        .               }
+  133,310 ( 0.35%)      if (newBalance == 2){
+   18,843 ( 0.05%)          if (TakeBalance(node->left)>=0){return RightRotate(node);}
+   68,348 ( 0.18%)  => avl.cpp:AVL::TakeBalance(TreeNode*) (1,402x)
+   86,186 ( 0.23%)  => avl.cpp:AVL::RightRotate(TreeNode*) (689x)
+        .                   else{
+    5,704 ( 0.01%)              node->left = LeftRotate(node->left);
+   86,698 ( 0.23%)  => avl.cpp:AVL::LeftRotate(TreeNode*) (713x)
+    4,991 ( 0.01%)              return RightRotate(node);
+   88,924 ( 0.23%)  => avl.cpp:AVL::RightRotate(TreeNode*) (713x)
+        .                   }
+        .               }
+   65,253 ( 0.17%)      return node;
+  592,176 ( 1.55%)  }
+        .           
+  566,712 ( 1.48%)  int AVL::GetHeight(TreeNode* node){
+  691,270 ( 1.81%)      return node ? node->height : 0;
+  283,356 ( 0.74%)  }
+        .           
+  425,034 ( 1.11%)  int AVL::TakeBalance(TreeNode* node) {
+1,345,941 ( 3.51%)      return node ? GetHeight(node->left) - GetHeight(node->right) : 0;
+1,541,338 ( 4.03%)  => avl.cpp:AVL::GetHeight(TreeNode*) (141,678x)
+  212,517 ( 0.55%)  }
+        .           
+  382,280 ( 1.00%)  void AVL::SetHeight(TreeNode *node){
+  152,912 ( 0.40%)      if (node == nullptr){return;}
+        .               int leftHeight,rightHeight;
+  305,824 ( 0.80%)      if (node->left!= nullptr){
+  349,255 ( 0.91%)          leftHeight = node->left->height;
+    6,605 ( 0.02%)      }else{leftHeight = 0;}
+  305,824 ( 0.80%)      if (node->right!= nullptr){
+  348,630 ( 0.91%)          rightHeight = node->right->height;
+    6,730 ( 0.02%)      }else{rightHeight = 0;}
+  764,560 ( 2.00%)      node->height = 1 + std::max(leftHeight, rightHeight);
+1,015,472 ( 2.65%)  => /usr/local/include/c++/14.3.0/bits/stl_algobase.h:int const& std::max<int>(int const&, int const&) (76,456x)
+  152,912 ( 0.40%)  }
+        .           
+        .           
+   10,505 ( 0.03%)  TreeNode* AVL::RightRotate(TreeNode *node){
+    6,303 ( 0.02%)      auto x = node->left;
+    6,303 ( 0.02%)      auto beta = x ->right;
+    6,303 ( 0.02%)      x ->right = node;
+    6,303 ( 0.02%)      node->left =beta;
+   10,505 ( 0.03%)      SetHeight(node);
+   94,293 ( 0.25%)  => avl.cpp:AVL::SetHeight(TreeNode*) (2,101x)
+   10,505 ( 0.03%)      SetHeight(x);
+  103,773 ( 0.27%)  => avl.cpp:AVL::SetHeight(TreeNode*) (2,101x)
+    2,101 ( 0.01%)      return x;
+    4,202 ( 0.01%)  }
+        .           
+        .           
+   10,520 ( 0.03%)  TreeNode* AVL::LeftRotate(TreeNode *node){
+    6,312 ( 0.02%)      auto y = node->right;
+    6,312 ( 0.02%)      auto beta = y->left;
+    6,312 ( 0.02%)      y->left = node;
+    6,312 ( 0.02%)      node->right = beta;
+   10,520 ( 0.03%)      SetHeight(node);
+   94,288 ( 0.25%)  => avl.cpp:AVL::SetHeight(TreeNode*) (2,104x)
+   10,520 ( 0.03%)      SetHeight(y);
+  103,124 ( 0.27%)  => avl.cpp:AVL::SetHeight(TreeNode*) (2,104x)
+    2,104 ( 0.01%)      return y;
+    4,208 ( 0.01%)  }
+        .           
+        .           
+        .           void AVL::PrintTree(TreeNode* root, int space, int indent) {
+        .               if (!root) return;
+        .               space += indent;
+        .               PrintTree(root->right, space);
+        .               std::cout << std::endl;
+        .               for (int i = indent; i < space; i++) std::cout << " ";
+        .               std::cout << root->val << "(" << TakeBalance(root) << ")" << std::endl;
+        .               PrintTree(root->left, space);
+        .           }
+        .           
+   71,712 ( 0.19%)  void AVL::Vacuum(TreeNode* root){
+   29,881 ( 0.08%)      if (root == nullptr){return;}
+   35,850 ( 0.09%)      Vacuum(root->left);
+  672,146 ( 1.76%)  => avl.cpp:AVL::Vacuum(TreeNode*)'2 (1x)
+   35,850 ( 0.09%)      Vacuum(root->right);
+  393,214 ( 1.03%)  => avl.cpp:AVL::Vacuum(TreeNode*)'2 (1x)
+   53,779 ( 0.14%)      delete root;
+      115 ( 0.00%)  => ???:operator delete(void*, unsigned long) (1x)
+       17 ( 0.00%)  => /workspaces/DA/lab2/avl.h:TreeNode::~TreeNode() (1x)
+   11,950 ( 0.03%)      root = nullptr;
+   35,856 ( 0.09%)  }
+        .           
+        .           void AVL::Serialize(TreeNode* node, std::ofstream& outChannel){
+        .               bool hasNode = (node!= nullptr);
+        .               outChannel.write(reinterpret_cast<const char*>(&hasNode),sizeof(hasNode));
+        .               if (!hasNode){
+        .                   return;
+        .               }
+        .               size_t len = node->val.size();
+-- line 182 ----------------------------------------
+-- line 209 ----------------------------------------
+        .               TreeNode* node = new TreeNode(key, int_value);
+        .               node->height = height;
+        .               node->left = Deserialize(inChannel);
+        .               node->right = Deserialize(inChannel);
+        .               return node;
+        .           }
+        .           
+        .           
+   35,856 ( 0.09%)  void Preprocessor::toLower(std::string& s){
+  529,679 ( 1.38%)      for (int i=0; i < s.length(); i++) {
+  142,827 ( 0.37%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::length() const (47,609x)
+    1,055 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+  874,301 ( 2.28%)          s[i] = std::tolower(s[i]);
+  457,963 ( 1.20%)  => ./ctype/./ctype/ctype.c:tolower (41,633x)
+  333,064 ( 0.87%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::operator[](unsigned long) (83,266x)
+    1,848 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (2x)
+        .               }
+   29,880 ( 0.08%)  }
+        .           
+        .           
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/local/include/c++/14.3.0/bits/char_traits.h
+--------------------------------------------------------------------------------
+Ir               
+
+-- line 358 ----------------------------------------
+      .                 lt(const char_type& __c1, const char_type& __c2) _GLIBCXX_NOEXCEPT
+      .                 {
+      .           	// LWG 467.
+      .           	return (static_cast<unsigned char>(__c1)
+      .           		< static_cast<unsigned char>(__c2));
+      .                 }
+      .           
+      .                 static _GLIBCXX17_CONSTEXPR int
+130,284 ( 0.34%)        compare(const char_type* __s1, const char_type* __s2, size_t __n)
+      .                 {
+ 43,428 ( 0.11%)  	if (__n == 0)
+      .           	  return 0;
+      .           #if __cplusplus >= 201703L
+ 43,428 ( 0.11%)  	if (std::__is_constant_evaluated())
+      .           	  {
+      .           	    for (size_t __i = 0; __i < __n; ++__i)
+      .           	      if (lt(__s1[__i], __s2[__i]))
+      .           		return -1;
+      .           	      else if (lt(__s2[__i], __s1[__i]))
+      .           		return 1;
+      .           	    return 0;
+      .           	  }
+      .           #endif
+173,716 ( 0.45%)  	return __builtin_memcmp(__s1, __s2, __n);
+312,838 ( 0.82%)  => ./string/../sysdeps/x86_64/multiarch/memcmp-avx2-movbe.S:__memcmp_avx2_movbe (21,714x)
+    780 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+ 43,428 ( 0.11%)        }
+      .           
+      .                 static _GLIBCXX17_CONSTEXPR size_t
+ 47,808 ( 0.12%)        length(const char_type* __s)
+      .                 {
+      .           #if __cplusplus >= 201703L
+ 23,904 ( 0.06%)  	if (std::__is_constant_evaluated())
+      .           	  return __gnu_cxx::char_traits<char_type>::length(__s);
+      .           #endif
+ 59,764 ( 0.16%)  	return __builtin_strlen(__s);
+155,376 ( 0.41%)  => ./string/../sysdeps/x86_64/multiarch/strlen-avx2.S:__strlen_avx2 (11,952x)
+    798 ( 0.00%)  => ./elf/../sysdeps/x86_64/dl-trampoline.h:_dl_runtime_resolve_xsave (1x)
+ 23,904 ( 0.06%)        }
+      .           
+      .                 static _GLIBCXX17_CONSTEXPR const char_type*
+      .                 find(const char_type* __s, size_t __n, const char_type& __a)
+      .                 {
+      .           	if (__n == 0)
+      .           	  return 0;
+      .           #if __cplusplus >= 201703L
+      .           	if (std::__is_constant_evaluated())
+-- line 400 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: /usr/local/include/c++/14.3.0/bits/stl_algobase.h
+--------------------------------------------------------------------------------
+Ir               
+
+-- line 249 ----------------------------------------
+      .              *
+      .              *  This is the simple classic generic implementation.  It will work on
+      .              *  temporary expressions, since they are only evaluated once, unlike a
+      .              *  preprocessor macro.
+      .             */
+      .             template<typename _Tp>
+      .               _GLIBCXX_NODISCARD _GLIBCXX14_CONSTEXPR
+      .               inline const _Tp&
+305,824 ( 0.80%)      max(const _Tp& __a, const _Tp& __b)
+      .               {
+      .                 // concept requirements
+      .                 __glibcxx_function_requires(_LessThanComparableConcept<_Tp>)
+      .                 //return  __a < __b ? __b : __a;
+458,736 ( 1.20%)        if (__a < __b)
+ 43,088 ( 0.11%)  	return __b;
+ 54,912 ( 0.14%)        return __a;
+152,912 ( 0.40%)      }
+      .           
+      .             /**
+      .              *  @brief This does what you think it does.
+      .              *  @ingroup sorting_algorithms
+      .              *  @param  __a  A thing of arbitrary type.
+      .              *  @param  __b  Another thing of arbitrary type.
+      .              *  @param  __comp  A @link comparison_functors comparison functor@endlink.
+      .              *  @return   The lesser of the parameters.
+-- line 273 ----------------------------------------
+
+--------------------------------------------------------------------------------
+-- Auto-annotated source: avl.h
+--------------------------------------------------------------------------------
+Ir               
+
+-- line 14 ----------------------------------------
+      .           public:
+      .               std::string val;
+      .               unsigned long long int_value;
+      .               int height;
+      .               TreeNode *left;
+      .               TreeNode *right;
+      .               TreeNode() : val(""), int_value(0), height(1), left(nullptr), right(nullptr) {}
+      .               
+ 35,850 ( 0.09%)      TreeNode(std::string x, unsigned long long int_val) 
+107,550 ( 0.28%)          : val(x), int_value(int_val), height(1), left(nullptr), right(nullptr) {}
+323,571 ( 0.84%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (5,975x)
+      .           
+ 65,725 ( 0.17%)      ~TreeNode() {}
+ 35,850 ( 0.09%)  => ???:std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string() (5,975x)
+      .           };
+      .           
+      .           class AVL {
+      .           private:
+      .               TreeNode *root;
+      .           public:
+      8 ( 0.00%)      AVL() : root(nullptr) {}
+      4 ( 0.00%)      ~AVL() {
+      6 ( 0.00%)          Vacuum(root);
+     12 ( 0.00%)  => /workspaces/DA/lab2/avl.cpp:AVL::Vacuum(TreeNode*) (1x)
+      2 ( 0.00%)          root = nullptr;
+      3 ( 0.00%)      }
+      .           
+      .               TreeNode* Add(TreeNode* node, const std::string& key, unsigned long long int_value, bool& flag);
+      .               TreeNode* Delete(TreeNode* node, const std::string& key, bool& flag);
+      .               TreeNode* Find(TreeNode* node, const std::string& key);
+      .               TreeNode* getRoot() { return root; }
+      .               void setRoot(TreeNode* newRoot) { root = newRoot; }
+      .               void PrintTree(TreeNode* node, int space = 0, int indent = 4);
+      .               void Serialize(TreeNode* node, std::ofstream& outChannel);
+-- line 44 ----------------------------------------
+-- line 49 ----------------------------------------
+      .               TreeNode* RightRotate(TreeNode *node);
+      .               TreeNode* LeftRotate(TreeNode *node);
+      .               void Vacuum(TreeNode* node);
+      .           };
+      .           
+      .           class Preprocessor {
+      .           public:
+      .               void toLower(std::string& s);
+      6 ( 0.00%)      Preprocessor() {}
+      6 ( 0.00%)      ~Preprocessor() {}
+      .           };
+      .           
+      .           #endif
+--------------------------------------------------------------------------------
+The following files chosen for auto-annotation could not be found:
+--------------------------------------------------------------------------------
+  ./ctype/./ctype/ctype.c
+  ./elf/../sysdeps/generic/dl-new-hash.h
+  ./elf/../sysdeps/x86_64/dl-machine.h
+  ./elf/./elf/dl-lookup.c
+  ./elf/./elf/dl-reloc.c
+  ./elf/./elf/do-rel.h
+  ./malloc/./malloc/malloc.c
+  ./string/../sysdeps/x86_64/multiarch/../multiarch/strcmp-sse2.S
+  ./string/../sysdeps/x86_64/multiarch/memcmp-avx2-movbe.S
+  ./string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+  ./string/../sysdeps/x86_64/multiarch/strlen-avx2.S
+
+--------------------------------------------------------------------------------
+Ir                  
+--------------------------------------------------------------------------------
+19,623,249 (51.24%)  events annotated
+
